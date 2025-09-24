@@ -14,8 +14,8 @@ export default {
         },
         
         fontFamily: {
-            "bold": ["Inter-Bold", "sans-serif"],
-            "medium": ["Inter-Medium", "sans-serif"],
+            "inter-bold": ["Inter-Bold", "sans-serif"],
+            "inter-medium": ["Inter-Medium", "sans-serif"],
         },  
     },
   },
