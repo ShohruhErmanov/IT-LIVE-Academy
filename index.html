@@ -9,14 +9,17 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
 </head>
 
-<body class="px-[15px]">
+<body class="">
 
     <!-- Header Start -->
 
     <header class="my-[24px] ">
-        <nav class="container mx-auto flex justify-between items-center ">
+        <nav class="container mx-auto flex justify-between items-center px-[15px]">
             <div class="flex gap-[29px] items-center ">
                 <div>
                     <img src="./src/img/logo.png" alt="">
@@ -279,9 +282,11 @@
         </div>
 
 
-        <div class="container mx-auto flex flex-col gap-y-[32px] lg:flex-row lg:justify-between lg:gap-y-[72px] mt-[43px] ">
+        <div
+            class="container mx-auto flex flex-col gap-y-[32px] lg:flex-row lg:justify-between lg:gap-y-[72px] mt-[43px] ">
             <div class="lg:w-[624px] w-full flex flex-col gap-y-[16px]">
-                <h3 class="font-inter-bold lg:text-[24px] text-[20px] not-italic font-bold leading-normal text-[#1C232C]">
+                <h3
+                    class="font-inter-bold lg:text-[24px] text-[20px] not-italic font-bold leading-normal text-[#1C232C]">
                     O’quvchimisiz?</h3>
                 <p class="text-[15px] not-italic font-medium leading-normal text-[#636C79]">Agarda o’quvchi bo’lsangiz
                     bizning xalqaro darajadagi tajribali mentorlarimizga shogird bo’ling</p>
@@ -294,16 +299,117 @@
                 <p class="text-[15px] not-italic font-medium leading-normal text-[#636C79]">Bizning mualliflar
                     jamoamizga qo’shilib, o’z tajribangizni boshqalar bilan oosn va qulay platforma
                     orqali ulashing</p>
-                <a href="" class="text-[15px] not-italic font-medium leading-normal bg-[#3B81F4] py-[15px] px-[24px] rounded-[8px] w-[116px] text-center text-white">Qo’shilish</a>
+                <a href=""
+                    class="text-[15px] not-italic font-medium leading-normal bg-[#3B81F4] py-[15px] px-[24px] rounded-[8px] w-[116px] text-center text-white">Qo’shilish</a>
             </div>
         </div>
+
+
+        <div class="bg-[#3B81F4] w-full">
+            <div class="container mx-auto flex flex-col items-center mt-[80px] py-[132px] pb-[132px] gap-y-[24px]">
+                <h2
+                    class="font-inter-bold text-3xl lg:text-5xl font-bold not-italic leading-[60px] text-white text-center px-[15px]">
+                    Istalgan nuqtadan onlayn o’qish imkoniyati</h2>
+                <p class="font-inter-medium font-xl not-italic font-medium leading-[30px] text-white">Biz sizga bu
+                    imkoniyatni taqdim qilamiz</p>
+                <a href=""
+                    class="bg-white py-[15px] px-[24px] rounded-lg text-base not-italic font-medium leading-normal text-[#1C232C]">Ro’yxatdan
+                    o’tish</a>
+            </div>
+        </div>
+
+
+        <div class="flex flex-col items-center py-[60px] gap-y-[32px]">
+            <h2 class="font-inter-bold lg:text-5xl not-italic font-bold leading-[68px] text-[#1C232C]">Tajribali
+                Mentorlar</h2>
+            <p class="font-inter-medium lg:text-[18px] not-italic font-medium leading-[30px] text-[#636C79]">Barcha
+                kurslarimiz tajribali mentorlar tomonidan tayyorlangan</p>
+        </div>
+
+        <div class="relative w-64 h-80 group overflow-hidden rounded-2xl shadow-lg owl-carousel px-[15px]">
+
+            <div>
+                 <img src="./src/img/image.png" alt="UI/UX Dizayner"
+                class=" object-cover hover:scale-110 duration-500 w-[405px] h-[500px]">
+
+            <div
+                class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end p-5 transition-all duration-500 ">
+                <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                <div class="flex gap-3">
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            </div>
+            
+            <div>
+                 <img src="./src/img/image1.png" alt="UI/UX Dizayner"
+                class="object-cover hover:scale-110 duration-500 w-[405px] h-[500px]">
+
+            <div
+                class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end p-5 transition-all duration-500 ">
+                <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                <div class="flex gap-3">
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            </div>
+            
+            <div>
+                 <img src="./src/img/image2.png" alt="UI/UX Dizayner"
+                class="w-[405px] h-[500px] object-cover hover:scale-110 duration-500">
+
+            <div
+                class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end p-5 transition-all duration-500 ">
+                <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                <div class="flex gap-3">
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            </div>
+            
+            <div>
+                 <img src="./src/img/image.png" alt="UI/UX Dizayner"
+                class="w-[405px] h-[500px] object-cover hover:scale-110 duration-500">
+
+            <div
+                class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end p-5 transition-all duration-500 ">
+                <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                <div class="flex gap-3">
+                    <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            </div>
+           
+        </div>
+
+
+
+        
     </main>
 
     <!-- Main End -->
 
 
 
-
+  
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
     <script src="./script.js"></script>
 </body>
 
