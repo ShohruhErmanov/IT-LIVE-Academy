@@ -31,11 +31,9 @@ links.forEach((link) => {
 
 $(document).ready(function () {
   $(".owl-carousel").owlCarousel({
-    items: 4,
+    items: 5,
     margin: 32,
     loop: true,
-    autoplay: true,
-    autoplayTimeout: 2000,
     responsive: {
       0: {
         items: 1,
@@ -47,7 +45,7 @@ $(document).ready(function () {
         items: 3,
       },
       1200: {
-        items: 4,
+        items: 5,
       },
     },
   });
